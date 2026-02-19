@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee 
+         http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+         version="3.1">
+  
+  <display-name>Excise Department REST Services</display-name>
+  
+  <servlet>
+    <servlet-name>TestServlet</servlet-name>
+    <servlet-class>com.example.registration.TestServlet</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+    <servlet-name>TestServlet</servlet-name>
+    <url-pattern>/test</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+    <servlet-name>GetExciseRegistrationService</servlet-name>
+    <servlet-class>com.example.registration.GetExciseRegistrationServiceServlet</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+    <servlet-name>GetExciseRegistrationService</servlet-name>
+    <url-pattern>/EDRestServices/registration/GetExciseRegistrationService</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+    <servlet-name>CreateAuditLogService</servlet-name>
+    <servlet-class>com.example.audit.CreateAuditLogServiceServlet</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+    <servlet-name>CreateAuditLogService</servlet-name>
+    <url-pattern>/EDRestServices/audit/CreateAuditLogService</url-pattern>
+  </servlet-mapping>
+  
+</web-app>
